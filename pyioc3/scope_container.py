@@ -32,7 +32,6 @@ class TransientScope(Scope):
             self._cache[annotation] = [instance]
 
     def use(self, annotation) -> object:
-        inst = self._cache[annotation].pop()
         if len(self._cache[annotation]) == 0:
             del self._cache[annotation]
         return inst
