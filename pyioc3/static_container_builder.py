@@ -142,7 +142,4 @@ class StaticContainerBuilder(ContainerBuilder):
 
         cycle = self._cycle_test.find_cycle(self._bound_members)
 
-        if cycle:
-            raise CircularDependencyError("Circular Dependency Detected: " + ", ".join([str(m.implementation) for m in cycle]))
-
         return container
