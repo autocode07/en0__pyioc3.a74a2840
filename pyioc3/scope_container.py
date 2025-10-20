@@ -10,7 +10,8 @@ class PersistentScope(Scope):
     def __contains__(self, annotation) -> bool:
         return annotation in self._cache.keys()
 
-    def add(self, annotation, instance) -> None:
+    def add(self, annotation, instance) ->None:
+        """TODO: Implement this function"""
         self._cache[annotation] = instance
 
     def use(self, annotation) -> object:
